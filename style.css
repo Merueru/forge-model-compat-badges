@@ -1,0 +1,123 @@
+.extra-network-pane .extra-network-cards > .card .fmb-model-badge {
+    position: absolute;
+    top: 3.15rem;
+    right: 0.45rem;
+    z-index: 150;
+    min-width: 2.25rem;
+    max-width: calc(100% - 1rem);
+    box-sizing: border-box;
+    padding: 0.18rem 0.45rem;
+    border: 1px solid rgba(255, 255, 255, 0.45);
+    border-radius: 0.45rem;
+    color: #f8fafc;
+    background: rgba(42, 48, 60, 0.58);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.38);
+    font-size: 0.72rem;
+    font-weight: 800;
+    line-height: 1.05;
+    letter-spacing: 0;
+    text-align: center;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.75);
+    pointer-events: auto;
+    opacity: 0.64;
+    cursor: pointer;
+    transform: translateY(0);
+    transition: opacity 120ms ease, transform 120ms ease, background-color 120ms ease, border-color 120ms ease;
+}
+
+.extra-network-pane .extra-network-cards > .card .fmb-model-badge[data-override="true"] {
+    outline: 2px solid rgba(255, 255, 255, 0.42);
+    outline-offset: 1px;
+}
+
+.extra-network-pane .extra-network-cards > .card:hover .fmb-model-badge {
+    opacity: 0.95;
+    transform: translateY(1px);
+}
+
+.extra-network-pane .extra-network-cards > .card .fmb-model-badge[data-status="match"] {
+    background: rgba(32, 150, 92, 0.72);
+    border-color: rgba(112, 255, 177, 0.64);
+}
+
+.extra-network-pane .extra-network-cards > .card .fmb-model-badge[data-status="maybe"] {
+    background: rgba(201, 137, 38, 0.76);
+    border-color: rgba(255, 211, 122, 0.7);
+}
+
+.extra-network-pane .extra-network-cards > .card .fmb-model-badge[data-status="incompatible"] {
+    background: rgba(206, 48, 48, 0.82);
+    border-color: rgba(255, 132, 132, 0.78);
+}
+
+.extra-network-pane .extra-network-cards > .card .fmb-model-badge[data-status="neutral"] {
+    background: rgba(92, 101, 116, 0.62);
+    border-color: rgba(214, 222, 235, 0.42);
+}
+
+.extra-network-pane .extra-network-cards > .card > .button-row {
+    z-index: 5;
+}
+
+.extra-network-pane .extra-network-cards > .card.card-minimal .fmb-model-badge {
+    top: 2.15rem;
+    right: 0.3rem;
+    min-width: 1.8rem;
+    padding: 0.12rem 0.32rem;
+    font-size: 0.62rem;
+}
+
+.fmb-type-menu {
+    position: fixed;
+    z-index: 9999;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(3.1rem, 1fr));
+    gap: 0.22rem;
+    max-height: min(58vh, 18rem);
+    box-sizing: border-box;
+    padding: 0.32rem;
+    border: 1px solid rgba(190, 205, 230, 0.52);
+    border-radius: 0.45rem;
+    background: rgba(15, 23, 34, 0.94);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.48);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    scrollbar-width: thin;
+    scrollbar-color: rgba(177, 190, 210, 0.5) transparent;
+}
+
+.fmb-type-option {
+    min-height: 1.45rem;
+    border: 1px solid rgba(148, 163, 184, 0.45);
+    border-radius: 0.35rem;
+    color: #e8eef8;
+    background: rgba(42, 52, 68, 0.88);
+    font-size: 0.68rem;
+    font-weight: 750;
+    letter-spacing: 0;
+    line-height: 1.05;
+    cursor: pointer;
+}
+
+.fmb-type-menu::-webkit-scrollbar {
+    width: 0.35rem;
+}
+
+.fmb-type-menu::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.fmb-type-menu::-webkit-scrollbar-thumb {
+    border-radius: 999px;
+    background: rgba(177, 190, 210, 0.42);
+}
+
+.fmb-type-menu::-webkit-scrollbar-thumb:hover {
+    background: rgba(207, 217, 232, 0.58);
+}
+
+.fmb-type-option:hover,
+.fmb-type-option[data-active="true"] {
+    border-color: rgba(125, 190, 255, 0.75);
+    background: rgba(38, 96, 158, 0.95);
+}
