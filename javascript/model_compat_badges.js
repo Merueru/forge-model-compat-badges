@@ -482,6 +482,12 @@
         document.addEventListener("keydown", (event) => {
             if (event.key === "Escape") closeTypeMenu();
         });
+        document.addEventListener("click", (event) => {
+            const target = event.target instanceof Element ? event.target : null;
+            if (target && target.closest(".extra-network-cards[id$='_checkpoints_cards'] > .card[data-name]")) {
+                setTimeout(refreshCurrentType, 250);
+            }
+        }, true);
     }
 
     function observeCards() {
@@ -531,6 +537,5 @@
         setupCardObserver();
         setTimeout(refreshCurrentType, 500);
         setupObserver();
-        state.refreshTimer = setInterval(refreshCurrentType, 1000);
     });
 })();
